@@ -1,0 +1,20 @@
+/* Tablet breakpoints */
+
+@media (min-width: 768px) {
+  .hero__actions {
+    justify-content: flex-start;
+  }
+
+  .video-demo__content {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  .container {
+    width: min(1160px, calc(100% - 2rem));
+  }
+
+  .site-nav ul {
+    justify-content: flex-start;
+  }
+}

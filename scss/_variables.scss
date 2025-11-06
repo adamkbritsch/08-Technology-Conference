@@ -1,0 +1,19 @@
+:root {
+  --bg-body: #040714;
+  --bg-surface: #0e1630;
+  --bg-surface-alt: #121c3a;
+  --bg-header: rgba(4, 7, 20, 0.92);
+  --border-surface: rgba(94, 234, 212, 0.08);
+  --accent: #58eaff;
+  --accent-secondary: #8b5cf6;
+  --accent-muted: rgba(88, 234, 255, 0.18);
+  --text-primary: #f4f7ff;
+  --text-muted: #9aa7c2;
+  --shadow-soft: 0 25px 50px -12px rgba(2, 8, 23, 0.65);
+  --radius-lg: 20px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --gap-lg: clamp(2.5rem, 4vw, 4rem);
+  --gap-md: clamp(1.75rem, 3vw, 3rem);
+  --gap-sm: clamp(1rem, 2vw, 1.5rem);
+}

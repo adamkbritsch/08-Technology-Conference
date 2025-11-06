@@ -1,0 +1,13 @@
+/* Desktop breakpoints */
+
+@media (min-width: 992px) {
+  .video-demo__content {
+    max-width: 980px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    width: min(1320px, calc(100% - 2rem));
+  }
+}
